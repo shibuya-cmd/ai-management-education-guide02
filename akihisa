@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIマネジメント大学教育ガイド</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', 'sans-serif';
+            background-color: #f8fafc;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .pillar-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .link-btn {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 1rem;
+            padding: 0.5rem 1rem;
+            background-color: #4f46e5;
+            color: white;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            transition: background-color 0.2s;
+            text-decoration: none;
+        }
+
+        .link-btn:hover {
+            background-color: #4338ca;
+        }
+
+        .model-tag {
+            display: inline-block;
+            background-color: #e0e7ff;
+            color: #4338ca;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        .career-link {
+            transition: all 0.2s;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 6rem;
+        }
+        .career-link:hover {
+            background-color: #6366f1;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Header Section -->
+    <header class="bg-indigo-900 text-white py-16 px-6 text-center shadow-lg">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">AIマネジメント大学教育ガイド</h1>
+        <p class="text-xl text-indigo-200 max-w-2xl mx-auto">
+            AIを「作る」だけでなく、「使いこなし、組織を導く」リーダーになるための学習ロードマップ
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-12">
+        
+        <!-- Section 1: Definition -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 border-l-4 border-indigo-500 pl-4">AIマネジメントとは何か？</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+                <p class="leading-relaxed text-lg mb-6">
+                    従来のコンピュータサイエンスが「アルゴリズムの構築」に焦点を当てるのに対し、大学における<strong>AIマネジメント教育</strong>は、AI技術をビジネス価値に変換し、リスクを管理し、人間とAIが共存する組織をデザインする能力を育成します。
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="p-6 bg-indigo-50 rounded-xl">
+                        <div class="text-indigo-600 font-bold text-xl mb-2">Technical Literacy</div>
+                        <p class="text-sm">AIの仕組みと限界を理解する「技術的素養」</p>
+                    </div>
+                    <div class="p-6 bg-emerald-50 rounded-xl">
+                        <div class="text-emerald-600 font-bold text-xl mb-2">Business Strategy</div>
+                        <p class="text-sm">投資対効果を見極め実装する「事業戦略」</p>
+                    </div>
+                    <div class="p-6 bg-rose-50 rounded-xl">
+                        <div class="text-rose-600 font-bold text-xl mb-2">Ethics & Governance</div>
+                        <p class="text-sm">偏見やプライバシーを守る「倫理と統治」</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Japan University Cases -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 border-l-4 border-indigo-500 pl-4">日本国内の主要な大学事例</h2>
+            <div class="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 東京大学 松尾研究室 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm card-hover flex flex-col h-full">
+                    <div class="mb-4">
+                        <h3 class="text-xl font-bold text-slate-900">東京大学 松尾研究室</h3>
+                        <p class="text-indigo-600 text-sm font-semibold mb-2">起業・社会実装・高度技術</p>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            日本を代表するAI research hub。「GCI（データサイエンス基礎講座）」や「DL基礎講座」を通じ、技術理解から社会実装、起業家育成までを一貫して支援しています。
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <a href="https://weblab.t.u-tokyo.ac.jp/" target="_blank" class="link-btn">公式HPを表示</a>
+                    </div>
+                </div>
+
+                <!-- 滋賀大学 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm card-hover flex flex-col h-full">
+                    <div class="mb-4">
+                        <h3 class="text-xl font-bold text-slate-900">滋賀大学</h3>
+                        <p class="text-emerald-600 text-sm font-semibold mb-2">データサイエンス学部・研究科</p>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            日本初のデータサイエンス学部。企業との共同研究が非常に盛んで、理論だけでなく「実際の経営課題をAI/データでどう解決するか」という実学を重視しています。
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <a href="https://www.ds.shiga-u.ac.jp/learning/curriculum/" target="_blank" class="link-btn">公式HPを表示</a>
+                    </div>
+                </div>
+
+                <!-- 一橋大学 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm card-hover flex flex-col h-full">
+                    <div class="mb-4">
+                        <h3 class="text-xl font-bold text-slate-900">一橋大学</h3>
+                        <p class="text-rose-600 text-sm font-semibold mb-2">ソーシャル・データサイエンス学部</p>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            社会科学とデータサイエンスを融合。AIが経済や社会に与える影響、法的・倫理的ガバナンスを設計できる、経営・政策リーダーを育成しています。
+                        </p>
+                    </div>
+                    <div class="mt-auto">
+                        <a href="https://www.sds.hit-u.ac.jp/" target="_blank" class="link-btn">公式HPを表示</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Curriculum Interactive -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold mb-8 border-l-4 border-indigo-500 pl-4">主要な学習カリキュラム</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="curriculum-container">
+                <!-- Data inserted via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Section 4: Career Path -->
+        <section class="mb-16 bg-slate-900 text-white p-10 rounded-3xl shadow-xl">
+            <h2 class="text-3xl font-bold mb-8 text-center">卒業後のキャリアパス</h2>
+            <p class="text-center text-slate-400 mb-8 -mt-4 text-sm">IPA「キャリア変革インタビュー」に基づくDX推進人材の5類型と実務事例</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 px-4">
+                <a href="https://www.ipa.go.jp/jinzai/skill-transformation/careerints/interview-05.html" target="_blank" class="career-link px-6 py-4 bg-indigo-700 rounded-xl font-semibold text-white no-underline">
+                    <span class="text-xs text-indigo-200 mb-1 block">Business Architect</span>
+                    ビジネスアーキテクト
+                </a>
+                <a href="https://www.ipa.go.jp/jinzai/skill-transformation/careerints/interview-03.html" target="_blank" class="career-link px-6 py-4 bg-indigo-700 rounded-xl font-semibold text-white no-underline">
+                    <span class="text-xs text-indigo-200 mb-1 block">Designer</span>
+                    デザイナー
+                </a>
+                <a href="https://www.ipa.go.jp/jinzai/skill-transformation/careerints/interview-01.html" target="_blank" class="career-link px-6 py-4 bg-indigo-700 rounded-xl font-semibold text-white no-underline">
+                    <span class="text-xs text-indigo-200 mb-1 block">Software Engineer</span>
+                    ソフトウェアエンジニア
+                </a>
+                <a href="https://www.ipa.go.jp/jinzai/skill-transformation/careerints/interview-07.html" target="_blank" class="career-link px-6 py-4 bg-indigo-700 rounded-xl font-semibold text-white no-underline">
+                    <span class="text-xs text-indigo-200 mb-1 block">Data Scientist</span>
+                    データサイエンティスト
+                </a>
+                <a href="https://www.ipa.go.jp/jinzai/skill-transformation/careerints/interview-08.html" target="_blank" class="career-link px-6 py-4 bg-indigo-700 rounded-xl font-semibold text-white no-underline">
+                    <span class="text-xs text-indigo-200 mb-1 block">Cyber Security</span>
+                    サイバーセキュリティ
+                </a>
+                <a href="https://www.ipa.go.jp/jinzai/skill-transformation/careerints/index.html" target="_blank" class="career-link px-6 py-4 bg-slate-800 border border-slate-700 rounded-xl font-semibold text-slate-300 no-underline">
+                    <span class="text-xs mb-1 block italic">Reference Hub</span>
+                    キャリア変革INDEX
+                </a>
+            </div>
+        </section>
+
+        <!-- Share & Copy Section -->
+        <section class="mt-20 border-t pt-12 text-center">
+            <h2 class="text-2xl font-bold mb-6 text-slate-800">このガイドを共有する</h2>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <!-- Email Share -->
+                <a id="email-link" href="#" class="inline-flex items-center px-8 py-3 bg-indigo-600 text-white font-bold rounded-full hover:bg-indigo-700 transition-all shadow-md">
+                    <span class="mr-2">✉️</span> メールで送る
+                </a>
+            </div>
+
+            <!-- URL Copy Box -->
+            <div class="flex flex-col items-center">
+                <div class="flex items-center bg-white border border-slate-300 rounded-lg p-2 shadow-sm max-w-md w-full overflow-hidden">
+                    <input type="text" id="site-url" value="" readonly 
+                           class="flex-grow bg-transparent px-3 text-sm text-slate-500 outline-none overflow-hidden text-ellipsis whitespace-nowrap">
+                    <button onclick="copyToClipboard()" id="copy-btn" 
+                            class="bg-slate-800 text-white px-4 py-2 rounded-md text-xs font-bold hover:bg-slate-700 transition-all shrink-0">
+                        URLをコピー
+                    </button>
+                </div>
+                <p id="copy-message" class="text-emerald-600 text-xs mt-2 font-bold opacity-0 transition-opacity">
+                    クリップボードにコピーしました！
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-slate-500 text-sm mt-20 pb-8">
+            <p>&copy; 2024 AI Management Education Guide. Created for educational purposes.</p>
+        </footer>
+    </main>
+
+    <script>
+        // 設定用：あなたのリポジトリ名に合わせてURLを生成
+        const REPO_NAME = "ai-management-education-guide";
+        const CURRENT_URL = window.location.href.includes("http") ? window.location.href : `https://your-username.github.io/${REPO_NAME}/`;
+
+        // ページ読み込み時にURLを反映
+        document.getElementById('site-url').value = CURRENT_URL;
+        document.getElementById('email-link').href = `mailto:?subject=AIマネジメント大学教育ガイドの共有&body=こちらの学習ガイドが参考になります。%0D%0A%0D%0A名称：AIマネジメント大学教育ガイド%0D%0AURL: ${CURRENT_URL}`;
+
+        /**
+         * クリップボードコピー関数
+         * セキュリティ制限を回避するため execCommand を使用
+         */
+        function copyToClipboard() {
+            const urlInput = document.getElementById('site-url');
+            const copyBtn = document.getElementById('copy-btn');
+            const message = document.getElementById('copy-message');
+
+            try {
+                // テキストを選択してコピーを実行
+                urlInput.select();
+                urlInput.setSelectionRange(0, 99999); // モバイル対応
+                document.execCommand('copy');
+                
+                // 成功時のUI更新
+                copyBtn.innerText = "完了！";
+                message.classList.remove('opacity-0');
+                
+                // 選択を解除
+                window.getSelection().removeAllRanges();
+
+                setTimeout(() => {
+                    copyBtn.innerText = "URLをコピー";
+                    message.classList.add('opacity-0');
+                }, 2000);
+            } catch (err) {
+                console.error('コピーに失敗しました', err);
+            }
+        }
+
+        const curriculumData = [
+            {
+                title: "AI技術の基礎と数理",
+                model: "リテラシー・数理基礎対応",
+                description: "機械学習、統計学の基礎。エンジニアと共通言語で会話できる能力を養います。",
+                icon: "📊",
+                refName: "東京大学：GCI講座",
+                refUrl: "https://gci.t.u-tokyo.ac.jp/"
+            },
+            {
+                title: "AIビジネス・モデル論",
+                model: "価値創造・ROI対応",
+                description: "AI導入による収益モデルの変化とビジネスケースの構築を学びます。",
+                icon: "🚀",
+                refName: "滋賀大：DS学部",
+                refUrl: "https://www.ds.shiga-u.ac.jp/"
+            },
+            {
+                title: "AI倫理と法規制",
+                model: "ガバナンス・倫理対応",
+                description: "著作権法、個人情報保護法、AI特有の倫理課題（説明責任）を学びます。",
+                icon: "⚖️",
+                refName: "東京大学：AIガバナンス",
+                refUrl: "https://ifi.u-tokyo.ac.jp/projects/ai-governance/"
+            },
+            {
+                title: "データドリブン・マネジメント",
+                model: "DX推進・組織文化対応",
+                description: "データに基づく意思決定を組織に定着させるための文化醸成を学びます。",
+                icon: "💡",
+                refName: "一橋大学：SDS教育",
+                refUrl: "https://www.sds.hit-u.ac.jp/education/"
+            },
+            {
+                title: "プロジェクト管理と実装",
+                model: "PM・ライフサイクル対応",
+                description: "AIプロジェクトの企画から運用までの実戦的な管理手法を学びます。",
+                icon: "🏗️",
+                refName: "東京大学：講座一覧",
+                refUrl: "https://weblab.t.u-tokyo.ac.jp/lecture/overview/"
+            },
+            {
+                title: "人間とAIの共生デザイン",
+                model: "社会システムデザイン対応",
+                description: "AIによる業務代替に伴う組織再設計とリスキリング戦略を学びます。",
+                icon: "🤝",
+                refName: "慶應義塾大学：AIC",
+                refUrl: "https://aic.keio.ac.jp/"
+            }
+        ];
+
+        const container = document.getElementById('curriculum-container');
+
+        curriculumData.forEach(item => {
+            const card = document.createElement('div');
+            card.className = "bg-white p-6 rounded-2xl border border-slate-200 shadow-sm card-hover flex flex-col";
+            card.innerHTML = `
+                <div class="flex-grow">
+                    <div class="pillar-icon">${item.icon}</div>
+                    <span class="model-tag">${item.model}</span>
+                    <h3 class="text-xl font-bold mb-3 text-slate-900">${item.title}</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-4">${item.description}</p>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-100">
+                    <p class="text-xs text-slate-400 font-bold mb-2">参照事例：</p>
+                    <a href="${item.refUrl}" target="_blank" class="text-indigo-600 text-xs font-bold hover:underline flex items-center">
+                        ${item.refName} <span class="ml-1">↗</span>
+                    </a>
+                </div>
+            `;
+            container.appendChild(card);
+        });
+    </script>
+</body>
+</html>
